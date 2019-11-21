@@ -52,7 +52,7 @@ Dear [Applicant],
 
 Thank you for choosing our University.
 
-As a result of you application for admission to our University, we would like to invite you to an interview. 
+As a result of your application for admission to our University, we would like to invite you to an interview. 
 
 Please follow the link below to choose the date and time that suits you best. 
 
