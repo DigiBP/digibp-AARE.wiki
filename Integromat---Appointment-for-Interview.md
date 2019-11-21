@@ -1,5 +1,6 @@
 ## Log in: [https://acuityscheduling.com/](https://acuityscheduling.com/)
 | username | hernadi.gabor@students.fhnw.ch |
+|-|-|
 |pass|fhnw2019|
 
 Automated processes with Integromat.
