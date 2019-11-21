@@ -1,4 +1,3 @@
-The Big Picture:
 
 Automated processes with Integromat.
 
