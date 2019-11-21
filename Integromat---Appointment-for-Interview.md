@@ -7,3 +7,26 @@ After the precess checked all the documentation from the student. It runs down t
 [Appointment book](https://app.acuityscheduling.com/schedule.php?owner=18549485&template=weekly)
 
 ![Acuity](https://user-images.githubusercontent.com/55827832/69012196-752d1800-0973-11ea-86c0-e70ba1abe25d.png)
+
+## Request (made to Camunda)
+| Parameter | Value |
+|-|-|
+| Url |https://digibp.herokuapp.com/rest/engine/default/message(https://digibp-aare.herokuapp.com/rest/engine/default/message) |
+| Method | POST |
+| Headers | `Content-Type: application/json` |
+
+### Payload
+```
+{
+  "messageName": "m_WaitForAppointmentScheduled",
+  "correlationKeys": { 
+    "email": { "value": "{{4.email}}", "type": "string" }
+  }
+}
+```
+### Payload parameters
+| Parameter | Explanation | Value to use |
+|-|-|-|
+| messageName | The name of the message used in Camunda | m_StartNewEnrolment |
+| tenantId | Used to correlate to the correct camunda instance | MI13 |
+| processVariables | A list of objects containing the name, value and type of the variable. These values will then be mapped inside the process. | see above |
