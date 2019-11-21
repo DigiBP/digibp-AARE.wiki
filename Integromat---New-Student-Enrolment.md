@@ -5,7 +5,7 @@ Is used as the starting point of our process (Start Event ID: `se_StartEnrolment
 ## Request (made to Camunda)
 | Parameter | Value |
 |-|-|
-| Url | [https://digibp.herokuapp.com/rest/engine/default/message](https://digibp.herokuapp.com/rest/engine/default/message) |
+| Url | [https://digibp-aare.herokuapp.com/rest/engine/default/message](https://digibp.herokuapp.com/rest/engine/default/message) |
 | Method | POST |
 | Headers | `Content-Type: application/json` |
 
@@ -13,7 +13,6 @@ Is used as the starting point of our process (Start Event ID: `se_StartEnrolment
 ```
 {
   "messageName": "m_StartNewEnrolment",
-  "tenantId": "MI13",
   "processVariables": {
     "timestamp": { "value": "{{1.columnzeitstempel}}", "type": "string" },
     "email": { "value": "{{1.`columne-mail-adresse`}}", "type": "string" },
@@ -38,5 +37,4 @@ Is used as the starting point of our process (Start Event ID: `se_StartEnrolment
 | Parameter | Explanation | Value to use |
 |-|-|-|
 | messageName | The name of the message used in Camunda | m_StartNewEnrolment |
-| tenantId | Used to correlate to the correct camunda instance | MI13 |
 | processVariables | A list of objects containing the name, value and type of the variable. These values will then be mapped inside the process. | see above |

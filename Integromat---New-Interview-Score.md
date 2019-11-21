@@ -5,7 +5,7 @@ Is used in the intermediate event (Event ID: `e_WaitForInterviewScores`). Whenev
 ## Request (made to Camunda)
 | Parameter | Value |
 |-|-|
-| Url | [https://digibp.herokuapp.com/rest/engine/default/message](https://digibp.herokuapp.com/rest/engine/default/message) |
+| Url | [https://digibp-aare.herokuapp.com/rest/engine/default/message](https://digibp.herokuapp.com/rest/engine/default/message) |
 | Method | POST |
 | Headers | `Content-Type: application/json` |
 
@@ -13,7 +13,6 @@ Is used in the intermediate event (Event ID: `e_WaitForInterviewScores`). Whenev
 ```
 {
   "messageName": "m_WaitForInterviewScores",
-  "tenantId": "MI13",
   "processVariables": {
     "motivationScore": { "value": "{{1.columnmotivation}}", "type": "integer" },
     "knowledgeScore": { "value": "{{1.columnknowledge}}", "type": "integer" },
@@ -29,6 +28,5 @@ Is used in the intermediate event (Event ID: `e_WaitForInterviewScores`). Whenev
 | Parameter | Explanation | Value to use |
 |-|-|-|
 | messageName | The name of the message used in Camunda | m_WaitForInterviewScores |
-| tenantId | Used to correlate to the correct camunda instance | MI13 |
 | processVariables | A list of objects containing the name, value and type of the variable. These values will then be mapped inside the process. | see above |
 | correlationKeys | Used to correlate this message call/request to a process instance (the instance only for this student) | email of the student |
