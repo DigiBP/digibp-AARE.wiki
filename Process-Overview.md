@@ -1,8 +1,8 @@
-As-Is Process
+As-Is Process by Us:
 
 ![AsIs by Us](https://user-images.githubusercontent.com/55827832/69012129-a6f1af00-0972-11ea-8f4a-2d500bc0cf5f.png)
 
-
+Original Admission Process:
 ![Original Admission Process](https://user-images.githubusercontent.com/55827832/69500172-1890a680-0ef9-11ea-9662-f2f7f747b6dd.png)
 
 The Admission Process 
