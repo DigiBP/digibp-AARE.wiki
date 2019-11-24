@@ -13,7 +13,9 @@ Preparation of Eligibility check
 
 A new application triggers the process.  First: The study assistant confirms that the application has arrived.  The study assistant checks the bachelor degree. If the university is unknown to the study assistant, he/she can look in the degree database or ask a public authority. It is checked whether the average grade is at least “good”. For unknown grades, the study assistant may translate to Swiss grades The average grade is calculated if it is not mentioned.  The study assistant has to register the student. The study assistant can discuss it with the head of the program at any time. The study assistant makes a recommendation, whether the candidate is eligible.  
 
+
 <img width="327" alt="2019-11-24_22h17_17" src="https://user-images.githubusercontent.com/55827832/69501835-0dde0d80-0f09-11ea-9aa7-c64d482357d9.png">
+
 
 To-be Process:
 <img width="667" alt="ToBe" src="https://user-images.githubusercontent.com/55827832/69012120-8d506780-0972-11ea-8c55-3d8642d9e402.png">
