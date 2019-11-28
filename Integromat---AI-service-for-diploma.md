@@ -10,7 +10,7 @@ This text is then analyzed:
 ## Request
 | Parameter | Value |
 |-|-|
-| Url | [https://hook.integromat.com/tq4rw8kedj96d4pm5wb3rery9pxz5fiz]() |
+| Url | [https://hook.integromat.com/tq4rw8kedj96d4pm5wb3rery9pxz5fiz](https://hook.integromat.com/tq4rw8kedj96d4pm5wb3rery9pxz5fiz) |
 | Method | POST |
 | Headers | `Content-Type: application/json`, `Accept: application/json` |
 | Payload | `{ "url": <url of diploma (google drive link)> }` |
