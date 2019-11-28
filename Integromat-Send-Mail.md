@@ -1,5 +1,5 @@
 # Integromat - Send Mail
-This service will send mails according to the parameters. It is used to send mail to the applicant in the following cases:
+This service will send mails according to the parameters. It is used to send automatic email to the applicant in the following cases:
 - to confirm receipt of application
 - to request for missing documents
 - to call for an interview
