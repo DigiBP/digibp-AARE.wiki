@@ -7,8 +7,6 @@
 ##  Services
 ***
 * [Send mail](https://github.com/DigiBP/digibp-AARE/wiki/Integromat-Send-Mail)
-***
-
 * [Templates](https://github.com/DigiBP/digibp-AARE/wiki/Email-Templates)
 
 # [Appointment for Interview](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---Appointment-for-Interview)
