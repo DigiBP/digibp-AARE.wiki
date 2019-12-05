@@ -5,7 +5,7 @@
 * [AI service for professional experience](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---AI-service-for-professional-experience)
 
 ##  Services
-***
+
 # Email
 
 * [Send mail](https://github.com/DigiBP/digibp-AARE/wiki/Integromat-Send-Mail)
