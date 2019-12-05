@@ -25,7 +25,7 @@ We are unable to process your application because the following document/s is/ar
 
 [- list the missing document/s here]
 
-Please submit the missing document/s before the application deadline expires.
+Please submit the missing document/s and confirm by email before the application deadline expires.
 
 Best regards,
 
@@ -37,7 +37,7 @@ Admission Office"
 
 Dear [Applicant],
 
-Congratulations! We are pleased to inform you of your admission to our University for Summer 2020. You will soon be receiving your official letter of admission to the University. Your letter will advise you of important information pertaining to the status of your admission. 
+Congratulations! We are pleased to inform you of your admission to our University [semester]. You will soon be receiving your official letter of admission to the University. Your letter will advise you of important information pertaining to the status of your admission. 
 
 Best regards,
 
@@ -69,7 +69,7 @@ Admission Office"
 
 Dear [Applicant],
 
-Thank you for your choosing our University. 
+Thank you for choosing our University. 
 
 After careful consideration of your application, we regret to inform you that we are not able to offer you admission at our University. 
 
