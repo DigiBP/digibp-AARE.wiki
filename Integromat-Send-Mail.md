@@ -21,7 +21,7 @@ To send the email, gmail is used. Email address: st.adm.ch@gmail.com Password: f
 
 ## Email Templates:
 
-* 1.  If all documents including the proof of payment are submitted:
+* If all documents including the proof of payment are submitted:
 
 "Subject : Confirmation of receipt of your admission application
 
@@ -35,7 +35,7 @@ Best regards,
 
 Admission Office"
 
-* 2.  If there is/are missing document/s including the proof of payment:
+* If there is/are missing document/s including the proof of payment:
 
 "Subject : Missing document/s
 
@@ -53,7 +53,7 @@ Best regards,
 
 Admission Office"
 
-* 3. If the applicant qualifies fully:
+*  If the applicant qualifies fully:
 
 "Subject: Your application for admission at our University
 
@@ -65,7 +65,7 @@ Best regards,
 
 Admission Office"
 
-* 4. If the applicant qualifies partially:
+* If the applicant qualifies partially:
 
 "Subject : Invitation to interview
 
@@ -83,7 +83,7 @@ Best regards,
 
 Admission Office"
 
-* 5. If the applicant does not qualify:
+*  If the applicant does not qualify:
 
 "Subject: You application for admission at our University
 
