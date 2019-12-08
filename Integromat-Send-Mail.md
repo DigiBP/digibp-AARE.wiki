@@ -19,6 +19,8 @@ To send the email, gmail is used. Email address: st.adm.ch@gmail.com Password: f
 
 
 
+Email Templates:
+
 1. If all documents including the proof of payment are submitted:
 
 "Subject : Confirmation of receipt of your admission application
