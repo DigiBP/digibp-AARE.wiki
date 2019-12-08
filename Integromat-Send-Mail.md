@@ -21,27 +21,28 @@ To send the email, gmail is used. Email address: st.adm.ch@gmail.com Password: f
 
 ## Email Templates:
 
-* If all documents including the proof of payment are submitted:
+**1. If all documents including the proof of payment are submitted:**
 
 "Subject : Confirmation of receipt of your admission application
 
 Dear [Applicant],
 
-Thank you for choosing our University.
+Thank you for choosing our University.  
 
-We are currently processing your application and will be in contact with you in due course.
+We are currently processing your application and will be in contact with you in due course. 
 
 Best regards,
 
 Admission Office"
 
-* If there is/are missing document/s including the proof of payment:
 
-"Subject : Missing document/s
+**2. If there is/are missing document/s including the proof of payment:**
+
+"Subject : Missing document/s 
 
 Dear [Applicant],
 
-Thank you for choosing our University.
+Thank you for choosing our University.  
 
 We are unable to process your application because the following document/s is/are missing :
 
@@ -53,19 +54,20 @@ Best regards,
 
 Admission Office"
 
-*  If the applicant qualifies fully:
+**3. If the applicant qualifies fully:**
 
-"Subject: Your application for admission at our University
+"Subject: Your application for admission at our University 
 
 Dear [Applicant],
 
-Congratulations! We are pleased to inform you of your admission to our University [semester]. You will soon be receiving your official letter of admission to the University. Your letter will advise you of important information pertaining to the status of your admission.
+Congratulations! We are pleased to inform you of your admission to our University [semester]. You will soon be receiving your official letter of admission to the University. Your letter will advise you of important information pertaining to the status of your admission. 
 
 Best regards,
 
 Admission Office"
 
-* If the applicant qualifies partially:
+
+**4. If the applicant qualifies partially:**
 
 "Subject : Invitation to interview
 
@@ -73,9 +75,9 @@ Dear [Applicant],
 
 Thank you for choosing our University.
 
-As a result of your application for admission to our University, we would like to invite you to an interview.
+As a result of your application for admission to our University, we would like to invite you to an interview. 
 
-Please follow the link below to choose the date and time that suits you best.
+Please follow the link below to choose the date and time that suits you best. 
 
 [insert the link here]
 
@@ -83,19 +85,21 @@ Best regards,
 
 Admission Office"
 
-*  If the applicant does not qualify:
+
+**5. If the applicant does not qualify:**
 
 "Subject: You application for admission at our University
 
 Dear [Applicant],
 
-Thank you for choosing our University.
+Thank you for choosing our University. 
 
-After careful consideration of your application, we regret to inform you that we are not able to offer you admission at our University.
+After careful consideration of your application, we regret to inform you that we are not able to offer you admission at our University. 
 
 We wish you all the best in your future endeavors.
 
 Best regards,
 
 Admission Office"
+
 
