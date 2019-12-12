@@ -1,4 +1,5 @@
 # Integromat - Send Mail
+![Scenario overview](images/integromat_send_mail_scenario_overview.png)
 This service will send mails according to the parameters. It is used to send automatic email to the applicant in the following cases:
 - to confirm receipt of application
 - to request for missing documents
