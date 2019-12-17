@@ -15,7 +15,7 @@ After the precess checked all the documentation from the student. It runs down t
 ## Request (made to Camunda)
 | Parameter | Value |
 |-|-|
-| Url |https://digibp.herokuapp.com/rest/engine/default/message(https://digibp-aare.herokuapp.com/rest/engine/default/message) |
+| Url | [https://digibp.herokuapp.com/rest/engine/default/message](https://digibp-aare.herokuapp.com/rest/engine/default/message) |
 | Method | POST |
 | Headers | `Content-Type: application/json` |
 

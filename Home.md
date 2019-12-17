@@ -1,8 +1,8 @@
-# As-Is Process by Us:
+# As-Is Process by Us
 
 ![AsIs by Us](https://user-images.githubusercontent.com/55827832/69012129-a6f1af00-0972-11ea-8f4a-2d500bc0cf5f.png)
 
-# Original Admission Process:
+# Original Admission Process
 
 ![Original Admission Process](https://user-images.githubusercontent.com/55827832/69500172-1890a680-0ef9-11ea-9662-f2f7f747b6dd.png)
 
@@ -18,5 +18,5 @@ A new application triggers the process.  First: The study assistant confirms tha
 ![](https://user-images.githubusercontent.com/55827832/69501835-0dde0d80-0f09-11ea-9aa7-c64d482357d9.png)
 
 
-# To-be Process:
+# To-be Process
 ![process ToBe](images/process-overview-tobe.png)
