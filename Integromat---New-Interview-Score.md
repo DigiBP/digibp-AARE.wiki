@@ -1,6 +1,10 @@
 # Integromat - New Interview Score
 ![Scenario overview](images/integromat_new_interview_score_scenario_overview.png)
-Is used in the intermediate event (Event ID: `e_WaitForInterviewScores`). Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a http request to the Camunda instance (hosted on Herokuapp). For that a message is used in Camunda (Message Name: `m_WaitForInterviewScores`)
+Is used in the intermediate event (Event ID: `e_WaitForInterviewScores`).
+Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a http request to the Camunda instance (hosted on Herokuapp).
+For that a message is used in Camunda (Message Name: `m_WaitForInterviewScores`)
+
+Link to the Google Forms: [Google Form for interview score](https://docs.google.com/forms/d/e/1FAIpQLSdElJyT5eMq7bSH2ofHWfpgopfD8v9g_n_6VjHcxdAznRssPQ/viewform?usp=sf_link)
 
 ## Request (made to Camunda)
 | Parameter | Value |

@@ -1,6 +1,10 @@
 # Integromat - New Student Enrolment
 ![Scenario overview](images/integromat_new_student_enrolment_scenario_overview.png)
-Is used as the starting point of our process (Start Event ID: `se_StartEnrolment`). Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a http request to the Camunda instance (hosted on Herokuapp). For that a message is used in Camunda (Message Name: `m_StartNewEnrolment`)
+Is used as the starting point of our process (Start Event ID: `se_StartEnrolment`).
+Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a http request to the Camunda instance (hosted on Herokuapp).
+For that a message is used in Camunda (Message Name: `m_StartNewEnrolment`)
+
+Link to the Google Forms: [Google Form for new student enrolment](https://docs.google.com/forms/d/e/1FAIpQLSeum_z0WEWnU_Opo8H0I_TiDOVTD-EQ9764GHsJ5OzlwsoaIg/viewform?usp=sf_link)
 
 ## Request (made to Camunda)
 | Parameter | Value |
