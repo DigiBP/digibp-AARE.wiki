@@ -31,6 +31,5 @@ After the precess checked all the documentation from the student. It runs down t
 ### Payload parameters
 | Parameter | Explanation | Value to use |
 |-|-|-|
-| messageName | The name of the message used in Camunda | m_StartNewEnrolment |
-| tenantId | Used to correlate to the correct camunda instance | MI13 |
-| processVariables | A list of objects containing the name, value and type of the variable. These values will then be mapped inside the process. | see above |
+| messageName | The name of the message used in Camunda | m_WaitForAppointmentScheduled |
+| correlationKeys | Used to correlate this message call/request to a process instance (the instance only for this student) | email of the student |
