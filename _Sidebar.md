@@ -1,7 +1,8 @@
 
 ## Home
 
-* [Process-Overview](https://github.com/DigiBP/digibp-AARE/wiki/Process-Overview)
+* [Process overview](https://github.com/DigiBP/digibp-AARE/wiki/Home)
+* [Limitations](https://github.com/DigiBP/digibp-AARE/wiki/Limitations)
 
 ##  AI
 * [AI Service for diploma](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---AI-service-for-diploma)
@@ -10,7 +11,7 @@
 
 ##  Services
 * [Send mail](https://github.com/DigiBP/digibp-AARE/wiki/Integromat-Send-Mail)
-* [Appointment for Interview](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---Appointment-for-Interview)
+* [Appointment for interview](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---Appointment-for-Interview)
 * [Interview-Score](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---New-Interview-Score)
-* [New-Student-Enrolment](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---New-Student-Enrolment)
-* [Update-Student-Enrolment](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---Update-Student-Enrolment)
+* [New student enrolment](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---New-Student-Enrolment)
+* [Update student enrolment](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---Update-Student-Enrolment)
