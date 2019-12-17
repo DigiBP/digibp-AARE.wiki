@@ -2,8 +2,10 @@
 ![Scenario overview](images/integromat_update_student_enrolement_scenario_overview.png)
 Is used when missing document(s) of a student are requested. 
 First an email is sent to the student, so that the student can update the document(s).
-After the student submitted the missing document(s), the student is asked to send an email to confirm it. 
-Then the integromat service will be triggered, fetch the updated documents (the whole application actually) from google forms (using the `email` parameter for correlation)
+After the student submitted the missing document(s), the student is asked to send an email to confirm it.
+
+The integromat service is connected to GMail (address: st.adm.ch@gmail.com Password: fhnw2019) and is triggered, when a new mail arrives.
+It will then fetch the updated documents (the whole application actually) from Google Forms (using the `email` parameter for correlation)
 and sends an http request to the Camunda instance (hosted on Herokuapp). For that a message is used in Camunda (Message Name: `m_WaitForUpdateNotification`)
 
 ## Request (made to Camunda)
@@ -43,6 +45,6 @@ and sends an http request to the Camunda instance (hosted on Herokuapp). For tha
 ### Payload parameters
 | Parameter | Explanation | Value to use |
 |-|-|-|
-| messageName | The name of the message used in Camunda | m_StartNewEnrolment |
+| messageName | The name of the message used in Camunda | m_WaitForUpdateNotification |
 | processVariables | A list of objects containing the name, value and type of the variable. These values will then be mapped inside the process. | see above |
 | correlationKeys | Used to correlate this message call/request to a process instance (the instance only for this student) | email of the student |
