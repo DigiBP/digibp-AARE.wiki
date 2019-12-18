@@ -1,4 +1,4 @@
-# As-Is Process by Us
+# As-Is Process (Ours)
 
 ![AsIs by Us](https://user-images.githubusercontent.com/55827832/69012129-a6f1af00-0972-11ea-8f4a-2d500bc0cf5f.png)
 
