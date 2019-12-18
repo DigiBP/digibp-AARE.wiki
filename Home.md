@@ -1,12 +1,10 @@
-# As-Is Process (Ours)
+# The As-Is Process (Ours)
 
 ![AsIs by Us](https://user-images.githubusercontent.com/55827832/69012129-a6f1af00-0972-11ea-8f4a-2d500bc0cf5f.png)
 
 # Original Admission Process
 
 ![Original Admission Process](https://user-images.githubusercontent.com/55827832/69500172-1890a680-0ef9-11ea-9662-f2f7f747b6dd.png)
-
-# The As-Is Process
 
 The following is a general description of the as-is process. The process starts when the administration office receives the application from a candidate.  First, the study assistant at the administration office prepares the eligibility check of the candidate, where the fulfillment of all the necessary application documents will be controlled. In particular, information about the university, the grade, and the professional experience will be examined. As a result of this activity, the assistant fills a student information form which will then be sent to the dean's office for eligibility check.  Candidates who obviously are not eligible are rejected. The other candidates are invited by the study assistant for an interview, which is made by the interview team. The output of the interview is a recommendation which is the input for the admission committee. The admission committee decides whether the candidate is accepted. The study assistant informs the candidate about acceptance or rejection. 
 
