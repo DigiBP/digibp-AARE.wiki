@@ -4,6 +4,7 @@
 * [Process overview](https://github.com/DigiBP/digibp-AARE/wiki/Home)
 * [Limitations](https://github.com/DigiBP/digibp-AARE/wiki/Limitations)
 * [Users for Camunda](https://github.com/DigiBP/digibp-AARE/wiki/Users-for-Camunda)
+* [Qualification decision table](https://github.com/DigiBP/digibp-AARE/wiki/Qualification-decision-table)
 
 ##  AI
 * [AI Service for diploma](https://github.com/DigiBP/digibp-AARE/wiki/Integromat---AI-service-for-diploma)
