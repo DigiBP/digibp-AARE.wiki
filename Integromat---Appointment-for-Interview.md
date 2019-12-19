@@ -3,6 +3,8 @@
 |-|-|
 |pass|fhnw2019|
 
+[https://app.acuityscheduling.com/schedule.php?owner=18549485&template=weekly](acuityscheduling)
+
 Automated processes with Integromat.
 
 <img width="630" alt="2019-11-21_10h50_31" src="https://user-images.githubusercontent.com/55827832/69328364-64b8be00-0c4f-11ea-8d3a-d862fe0b6da7.png">
